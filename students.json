@@ -1,0 +1,21 @@
+[
+    {
+        "roll_no": 103,
+        "name": "prachi",
+        "age": 19,
+        "course": "CSE"
+    },
+
+    {
+        "roll_no": 104,
+        "name": "Rahul",
+        "age": 20,
+        "course": "CSE"
+    },
+    {
+        "roll_no": 106,
+        "name": "riya",
+        "age": 18,
+        "course": "cse"
+    }
+]
